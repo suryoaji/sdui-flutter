@@ -1,0 +1,313 @@
+{
+  "version": 2,
+  "screen": {
+    "background": "#eff6ff",
+    "stagger": 70,
+    "children": [
+      {
+        "type": "text",
+        "style": "caption",
+        "value": "Good morning, Prita"
+      },
+      {
+        "type": "text",
+        "style": "title",
+        "value": "Your business, one tap away"
+      },
+      {
+        "type": "countdown",
+        "label": "Free transfer promo ends in",
+        "until": "2026-12-31T23:59:59+07:00",
+        "animation": "bounce"
+      },
+      {
+        "type": "hero",
+        "title": "Send money with no fee",
+        "subtitle": "To any bank, until the end of the year",
+        "emoji": "⚡",
+        "colors": [
+          "#1d4ed8",
+          "#7c3aed"
+        ],
+        "action": {
+          "type": "navigate",
+          "to": "/transfer"
+        },
+        "animation": {
+          "name": "float",
+          "duration": 3200
+        }
+      },
+      {
+        "type": "grid",
+        "columns": 4,
+        "items": [
+          {
+            "emoji": "📱",
+            "label": "Credit",
+            "action": {
+              "type": "navigate",
+              "to": "/ppob/credit"
+            }
+          },
+          {
+            "emoji": "💡",
+            "label": "Electricity",
+            "action": {
+              "type": "navigate",
+              "to": "/ppob/electricity"
+            }
+          },
+          {
+            "emoji": "💸",
+            "label": "Transfer",
+            "action": {
+              "type": "navigate",
+              "to": "/transfer"
+            }
+          },
+          {
+            "emoji": "🧾",
+            "label": "Bills",
+            "action": {
+              "type": "navigate",
+              "to": "/bills"
+            }
+          },
+          {
+            "emoji": "💧",
+            "label": "Water",
+            "action": {
+              "type": "navigate",
+              "to": "/ppob/water"
+            }
+          },
+          {
+            "emoji": "🏦",
+            "label": "Savings",
+            "action": {
+              "type": "navigate",
+              "to": "/savings"
+            }
+          },
+          {
+            "emoji": "📈",
+            "label": "Invest",
+            "action": {
+              "type": "navigate",
+              "to": "/invest"
+            }
+          }
+        ]
+      },
+      {
+        "type": "button",
+        "label": "Send money",
+        "action": {
+          "type": "navigate",
+          "to": "/transfer"
+        },
+        "animation": "pulse"
+      },
+      {
+        "type": "tabbar",
+        "items": [
+          {
+            "emoji": "🏠",
+            "label": "Home",
+            "screen": "home"
+          },
+          {
+            "emoji": "📄",
+            "label": "Loans",
+            "screen": "loans"
+          },
+          {
+            "emoji": "🔔",
+            "label": "Inbox",
+            "screen": "inbox"
+          },
+          {
+            "emoji": "👤",
+            "label": "Profile",
+            "screen": "profile"
+          }
+        ]
+      }
+    ]
+  },
+  "screens": {
+    "loans": {
+      "background": "#f5f3ff",
+      "stagger": 60,
+      "children": [
+        {
+          "type": "text",
+          "style": "title",
+          "value": "My loans"
+        },
+        {
+          "type": "progress",
+          "label": "Loan repaid",
+          "caption": "15 of 25 installments",
+          "value": 0.6
+        },
+        {
+          "type": "list",
+          "title": "Active loan",
+          "items": [
+            {
+              "title": "Business loan",
+              "subtitle": "Rp 5.000.000 · 25 weeks",
+              "trailing": "Active"
+            },
+            {
+              "title": "Next installment",
+              "subtitle": "Due 12 Nov",
+              "trailing": "Rp 250.000"
+            },
+            {
+              "title": "Paid so far",
+              "subtitle": "15 installments",
+              "trailing": "Rp 3.750.000"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "History",
+          "items": [
+            {
+              "title": "First loan",
+              "subtitle": "Paid off · March 2025",
+              "trailing": "Rp 3.000.000"
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "label": "Pay installment",
+          "action": {
+            "type": "navigate",
+            "to": "/repayment"
+          }
+        }
+      ]
+    },
+    "inbox": {
+      "background": "#f5f3ff",
+      "stagger": 60,
+      "children": [
+        {
+          "type": "text",
+          "style": "title",
+          "value": "Inbox"
+        },
+        {
+          "type": "list",
+          "title": "Today",
+          "items": [
+            {
+              "title": "Installment reminder",
+              "subtitle": "Rp 250.000 due on Thursday",
+              "trailing": "09:00"
+            },
+            {
+              "title": "Cashback received",
+              "subtitle": "Rp 25.000 from your last payment",
+              "trailing": "08:12"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Earlier",
+          "items": [
+            {
+              "title": "Group meeting moved",
+              "subtitle": "Thursday 09:00 at Bu Rina's house",
+              "trailing": "Mon"
+            },
+            {
+              "title": "New: water bills",
+              "subtitle": "Pay PDAM from the app",
+              "trailing": "Sun"
+            }
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "background": "#f5f3ff",
+      "stagger": 60,
+      "children": [
+        {
+          "type": "text",
+          "style": "title",
+          "value": "Profile"
+        },
+        {
+          "type": "hero",
+          "title": "Prita Pitri",
+          "subtitle": "Partner since 2021 · Group Mawar",
+          "emoji": "👩🏻",
+          "colors": [
+            "#6d28d9",
+            "#c026d3"
+          ],
+          "action": {
+            "type": "navigate",
+            "to": "/lending/profile/edit"
+          },
+          "animation": "scaleIn"
+        },
+        {
+          "type": "grid",
+          "columns": 4,
+          "items": [
+            {
+              "emoji": "⚙️",
+              "label": "Settings"
+            },
+            {
+              "emoji": "🔒",
+              "label": "Security"
+            },
+            {
+              "emoji": "💬",
+              "label": "Help"
+            },
+            {
+              "emoji": "🌐",
+              "label": "Language"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Account",
+          "items": [
+            {
+              "title": "Phone",
+              "subtitle": "0812 •••• 4410"
+            },
+            {
+              "title": "Bank account",
+              "subtitle": "BRI •••• 2231",
+              "trailing": "Verified"
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "label": "Log out",
+          "action": {
+            "type": "navigate",
+            "to": "/logout"
+          },
+          "style": "secondary"
+        }
+      ]
+    }
+  }
+}

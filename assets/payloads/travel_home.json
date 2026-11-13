@@ -1,0 +1,368 @@
+{
+  "version": 1,
+  "screen": {
+    "background": "#f0f9ff",
+    "stagger": 70,
+    "children": [
+      {
+        "type": "text",
+        "style": "caption",
+        "value": "Hi Jared"
+      },
+      {
+        "type": "text",
+        "style": "title",
+        "value": "Where to next?"
+      },
+      {
+        "type": "hero",
+        "title": "A weekend in Bali from Rp 1,2 juta",
+        "subtitle": "Flight and two nights included",
+        "emoji": "🏝️",
+        "colors": [
+          "#0369a1",
+          "#06b6d4"
+        ],
+        "action": {
+          "type": "navigate",
+          "to": "/deals/bali"
+        },
+        "animation": "scaleIn"
+      },
+      {
+        "type": "grid",
+        "columns": 4,
+        "items": [
+          {
+            "emoji": "✈️",
+            "label": "Flights",
+            "action": {
+              "type": "navigate",
+              "to": "/flights"
+            }
+          },
+          {
+            "emoji": "🏨",
+            "label": "Hotels",
+            "action": {
+              "type": "navigate",
+              "to": "/hotels"
+            }
+          },
+          {
+            "emoji": "🚆",
+            "label": "Trains",
+            "action": {
+              "type": "navigate",
+              "to": "/trains"
+            }
+          },
+          {
+            "emoji": "⛴️",
+            "label": "Ferries",
+            "action": {
+              "type": "navigate",
+              "to": "/ferries"
+            }
+          },
+          {
+            "emoji": "🚗",
+            "label": "Cars",
+            "action": {
+              "type": "navigate",
+              "to": "/cars"
+            }
+          },
+          {
+            "emoji": "🎟️",
+            "label": "Tickets",
+            "action": {
+              "type": "navigate",
+              "to": "/tickets"
+            }
+          },
+          {
+            "emoji": "🛂",
+            "label": "Visa",
+            "action": {
+              "type": "navigate",
+              "to": "/visa"
+            }
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "title": "Trending",
+        "actionLabel": "See all",
+        "action": {
+          "type": "navigate",
+          "to": "/travel/all"
+        }
+      },
+      {
+        "type": "carousel",
+        "items": [
+          {
+            "title": "Labuan Bajo",
+            "subtitle": "3D2N sailing trip",
+            "emoji": "⛵",
+            "colors": [
+              "#0284c7",
+              "#0e7490"
+            ],
+            "badge": "Hot"
+          },
+          {
+            "title": "Yogyakarta",
+            "subtitle": "Temples and food tour",
+            "emoji": "🛕",
+            "colors": [
+              "#a16207",
+              "#c2410c"
+            ]
+          },
+          {
+            "title": "Bromo sunrise",
+            "subtitle": "Jeep and guide",
+            "emoji": "🌄",
+            "colors": [
+              "#7c3aed",
+              "#db2777"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "progress",
+        "label": "Gold tier",
+        "caption": "2 more trips to unlock",
+        "value": 0.7
+      },
+      {
+        "type": "list",
+        "title": "Your trips",
+        "items": [
+          {
+            "title": "SUB → DPS",
+            "subtitle": "Fri 14 Nov, 07:40",
+            "trailing": "GA 345"
+          },
+          {
+            "title": "Villa in Ubud",
+            "subtitle": "2 nights from 14 Nov",
+            "trailing": "Confirmed"
+          }
+        ]
+      },
+      {
+        "type": "button",
+        "label": "Check in online",
+        "action": {
+          "type": "navigate",
+          "to": "/trips/checkin"
+        }
+      },
+      {
+        "type": "tabbar",
+        "items": [
+          {
+            "emoji": "🧭",
+            "label": "Explore",
+            "screen": "home"
+          },
+          {
+            "emoji": "🎫",
+            "label": "Trips",
+            "screen": "trips"
+          },
+          {
+            "emoji": "💬",
+            "label": "Inbox",
+            "screen": "inbox"
+          },
+          {
+            "emoji": "👤",
+            "label": "Profile",
+            "screen": "profile"
+          }
+        ]
+      }
+    ]
+  },
+  "screens": {
+    "trips": {
+      "background": "#f0f9ff",
+      "stagger": 60,
+      "children": [
+        {
+          "type": "text",
+          "style": "title",
+          "value": "Trips"
+        },
+        {
+          "type": "progress",
+          "label": "Bali, 14–16 Nov",
+          "caption": "Tickets, hotel and check-in ready",
+          "value": 0.9
+        },
+        {
+          "type": "list",
+          "title": "Itinerary",
+          "items": [
+            {
+              "title": "SUB → DPS",
+              "subtitle": "Fri 14 Nov, 07:40",
+              "trailing": "GA 345"
+            },
+            {
+              "title": "Villa in Ubud",
+              "subtitle": "Check-in 14:00",
+              "trailing": "2 nights"
+            },
+            {
+              "title": "DPS → SUB",
+              "subtitle": "Sun 16 Nov, 18:10",
+              "trailing": "GA 348"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Past trips",
+          "items": [
+            {
+              "title": "Yogyakarta",
+              "subtitle": "August 2026",
+              "trailing": "3 nights"
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "label": "Check in online",
+          "action": {
+            "type": "navigate",
+            "to": "/trips/checkin"
+          }
+        }
+      ]
+    },
+    "inbox": {
+      "background": "#f0f9ff",
+      "stagger": 60,
+      "children": [
+        {
+          "type": "text",
+          "style": "title",
+          "value": "Inbox"
+        },
+        {
+          "type": "list",
+          "title": "Today",
+          "items": [
+            {
+              "title": "Gate change",
+              "subtitle": "GA 345 now boards at gate 4",
+              "trailing": "10:20"
+            },
+            {
+              "title": "Hotel confirmed",
+              "subtitle": "Villa in Ubud, 2 nights",
+              "trailing": "09:02"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Earlier",
+          "items": [
+            {
+              "title": "Price drop",
+              "subtitle": "Jakarta → Tokyo now Rp 4,9 juta",
+              "trailing": "Mon"
+            },
+            {
+              "title": "Points added",
+              "subtitle": "+320 from your last trip",
+              "trailing": "Sat"
+            }
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "background": "#f0f9ff",
+      "stagger": 60,
+      "children": [
+        {
+          "type": "text",
+          "style": "title",
+          "value": "Profile"
+        },
+        {
+          "type": "hero",
+          "title": "Jared Leto",
+          "subtitle": "Gold tier · 14 trips",
+          "emoji": "🧑🏻",
+          "colors": [
+            "#0369a1",
+            "#06b6d4"
+          ],
+          "action": {
+            "type": "navigate",
+            "to": "/travel/profile/edit"
+          },
+          "animation": "scaleIn"
+        },
+        {
+          "type": "grid",
+          "columns": 4,
+          "items": [
+            {
+              "emoji": "⚙️",
+              "label": "Settings"
+            },
+            {
+              "emoji": "🔒",
+              "label": "Security"
+            },
+            {
+              "emoji": "💬",
+              "label": "Help"
+            },
+            {
+              "emoji": "🌐",
+              "label": "Language"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Travel documents",
+          "items": [
+            {
+              "title": "Passport",
+              "subtitle": "Valid until 2031",
+              "trailing": "Saved"
+            },
+            {
+              "title": "ID card",
+              "subtitle": "KTP",
+              "trailing": "Saved"
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "label": "Log out",
+          "action": {
+            "type": "navigate",
+            "to": "/logout"
+          },
+          "style": "secondary"
+        }
+      ]
+    }
+  }
+}

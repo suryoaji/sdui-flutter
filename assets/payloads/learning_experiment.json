@@ -1,0 +1,392 @@
+{
+  "version": 1,
+  "experiment": "learning-home-b",
+  "screen": {
+    "background": "#fdf4ff",
+    "stagger": 90,
+    "children": [
+      {
+        "type": "text",
+        "style": "caption",
+        "value": "12-day streak 🔥"
+      },
+      {
+        "type": "text",
+        "style": "title",
+        "value": "Keep going, Morgan"
+      },
+      {
+        "type": "section",
+        "title": "Continue learning",
+        "actionLabel": "See all",
+        "action": {
+          "type": "navigate",
+          "to": "/learning/all"
+        }
+      },
+      {
+        "type": "carousel",
+        "items": [
+          {
+            "title": "Coroutines 101",
+            "subtitle": "Lesson 4 of 9",
+            "emoji": "⚙️",
+            "colors": [
+              "#7c3aed",
+              "#4f46e5"
+            ],
+            "badge": "18 min"
+          },
+          {
+            "title": "Flutter layouts",
+            "subtitle": "Lesson 2 of 7",
+            "emoji": "📐",
+            "colors": [
+              "#0284c7",
+              "#2563eb"
+            ],
+            "badge": "12 min"
+          },
+          {
+            "title": "SQL joins",
+            "subtitle": "Lesson 1 of 5",
+            "emoji": "🔗",
+            "colors": [
+              "#059669",
+              "#0d9488"
+            ]
+          }
+        ],
+        "animation": "slideLeft"
+      },
+      {
+        "type": "button",
+        "label": "Browse courses",
+        "action": {
+          "type": "navigate",
+          "to": "/courses"
+        },
+        "style": "secondary"
+      },
+      {
+        "type": "grid",
+        "columns": 4,
+        "items": [
+          {
+            "emoji": "🤖",
+            "label": "Kotlin",
+            "action": {
+              "type": "navigate",
+              "to": "/topic/kotlin"
+            }
+          },
+          {
+            "emoji": "💙",
+            "label": "Flutter",
+            "action": {
+              "type": "navigate",
+              "to": "/topic/flutter"
+            }
+          },
+          {
+            "emoji": "🎨",
+            "label": "Design",
+            "action": {
+              "type": "navigate",
+              "to": "/topic/ui"
+            }
+          },
+          {
+            "emoji": "🗄️",
+            "label": "SQL",
+            "action": {
+              "type": "navigate",
+              "to": "/topic/sql"
+            }
+          },
+          {
+            "emoji": "🧪",
+            "label": "Testing",
+            "action": {
+              "type": "navigate",
+              "to": "/topic/testing"
+            }
+          },
+          {
+            "emoji": "☁️",
+            "label": "Cloud",
+            "action": {
+              "type": "navigate",
+              "to": "/topic/cloud"
+            }
+          },
+          {
+            "emoji": "🧠",
+            "label": "AI",
+            "action": {
+              "type": "navigate",
+              "to": "/topic/ai"
+            }
+          }
+        ]
+      },
+      {
+        "type": "hero",
+        "title": "Ten minutes a day",
+        "subtitle": "Short lessons that fit a commute",
+        "emoji": "⏱️",
+        "colors": [
+          "#9333ea",
+          "#db2777"
+        ],
+        "action": {
+          "type": "navigate",
+          "to": "/plans/daily"
+        },
+        "animation": "fadeIn"
+      },
+      {
+        "type": "progress",
+        "label": "Kotlin basics",
+        "caption": "7 of 9 lessons done",
+        "value": 0.78
+      },
+      {
+        "type": "tabbar",
+        "items": [
+          {
+            "emoji": "🏠",
+            "label": "Learn",
+            "screen": "home"
+          },
+          {
+            "emoji": "📚",
+            "label": "Courses",
+            "screen": "courses"
+          },
+          {
+            "emoji": "🏅",
+            "label": "Progress",
+            "screen": "progress"
+          },
+          {
+            "emoji": "👤",
+            "label": "Profile",
+            "screen": "profile"
+          }
+        ]
+      }
+    ]
+  },
+  "screens": {
+    "courses": {
+      "background": "#faf5ff",
+      "stagger": 60,
+      "children": [
+        {
+          "type": "text",
+          "style": "title",
+          "value": "My courses"
+        },
+        {
+          "type": "list",
+          "title": "In progress",
+          "items": [
+            {
+              "title": "Kotlin basics",
+              "subtitle": "7 of 9 lessons",
+              "trailing": "78%"
+            },
+            {
+              "title": "Flutter layouts",
+              "subtitle": "2 of 7 lessons",
+              "trailing": "28%"
+            },
+            {
+              "title": "SQL joins",
+              "subtitle": "1 of 5 lessons",
+              "trailing": "20%"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "style": "caption",
+          "value": "Recommended for you"
+        },
+        {
+          "type": "carousel",
+          "items": [
+            {
+              "title": "Compose state",
+              "subtitle": "Android · 6 lessons",
+              "emoji": "🧩",
+              "colors": [
+                "#7c3aed",
+                "#4f46e5"
+              ],
+              "badge": "New"
+            },
+            {
+              "title": "Testing in Flutter",
+              "subtitle": "Flutter · 5 lessons",
+              "emoji": "🧪",
+              "colors": [
+                "#0284c7",
+                "#2563eb"
+              ]
+            },
+            {
+              "title": "REST basics",
+              "subtitle": "Backend · 4 lessons",
+              "emoji": "🔌",
+              "colors": [
+                "#059669",
+                "#0d9488"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "label": "Browse all courses",
+          "action": {
+            "type": "navigate",
+            "to": "/courses"
+          }
+        }
+      ]
+    },
+    "progress": {
+      "background": "#faf5ff",
+      "stagger": 60,
+      "children": [
+        {
+          "type": "text",
+          "style": "title",
+          "value": "Progress"
+        },
+        {
+          "type": "progress",
+          "label": "Weekly goal",
+          "caption": "5 of 7 days",
+          "value": 0.71
+        },
+        {
+          "type": "grid",
+          "columns": 4,
+          "items": [
+            {
+              "emoji": "🔥",
+              "label": "12-day streak"
+            },
+            {
+              "emoji": "🏅",
+              "label": "First course"
+            },
+            {
+              "emoji": "⚡",
+              "label": "Fast learner"
+            },
+            {
+              "emoji": "🎯",
+              "label": "Quiz ace"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "This month",
+          "items": [
+            {
+              "title": "Lessons finished",
+              "subtitle": "Since 1 Oct",
+              "trailing": "23"
+            },
+            {
+              "title": "Quizzes passed",
+              "subtitle": "Out of 11",
+              "trailing": "9"
+            },
+            {
+              "title": "Time spent",
+              "subtitle": "About 13 min a day",
+              "trailing": "6 h 40 min"
+            }
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "background": "#faf5ff",
+      "stagger": 60,
+      "children": [
+        {
+          "type": "text",
+          "style": "title",
+          "value": "Profile"
+        },
+        {
+          "type": "hero",
+          "title": "Morgan Stark",
+          "subtitle": "Learning since 2024 · Level 7",
+          "emoji": "👩🏽‍💻",
+          "colors": [
+            "#7c3aed",
+            "#2563eb"
+          ],
+          "action": {
+            "type": "navigate",
+            "to": "/learning/profile/edit"
+          },
+          "animation": "scaleIn"
+        },
+        {
+          "type": "grid",
+          "columns": 4,
+          "items": [
+            {
+              "emoji": "⚙️",
+              "label": "Settings"
+            },
+            {
+              "emoji": "🔒",
+              "label": "Security"
+            },
+            {
+              "emoji": "💬",
+              "label": "Help"
+            },
+            {
+              "emoji": "🌐",
+              "label": "Language"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Account",
+          "items": [
+            {
+              "title": "Email",
+              "subtitle": "morgan@•••.com"
+            },
+            {
+              "title": "Plan",
+              "subtitle": "Pro · renews 1 Dec"
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "label": "Log out",
+          "action": {
+            "type": "navigate",
+            "to": "/logout"
+          },
+          "style": "secondary"
+        }
+      ]
+    }
+  }
+}

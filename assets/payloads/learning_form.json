@@ -1,0 +1,291 @@
+{
+  "version": 1,
+  "screen": {
+    "background": "#faf5ff",
+    "stagger": 60,
+    "children": [
+      {
+        "type": "text",
+        "style": "caption",
+        "value": "Kotlin basics"
+      },
+      {
+        "type": "text",
+        "style": "title",
+        "value": "Set up your study plan"
+      },
+      {
+        "type": "form",
+        "id": "learning-form",
+        "fields": [
+          {
+            "name": "name",
+            "type": "text",
+            "label": "Your name",
+            "required": true,
+            "minLength": 2
+          },
+          {
+            "name": "email",
+            "type": "email",
+            "label": "Email",
+            "required": true
+          },
+          {
+            "name": "level",
+            "type": "select",
+            "label": "Your level",
+            "required": true,
+            "options": [
+              "Beginner",
+              "Some experience",
+              "Working developer"
+            ]
+          },
+          {
+            "name": "hours",
+            "type": "number",
+            "label": "Hours per week",
+            "required": true,
+            "min": 1,
+            "max": 40
+          },
+          {
+            "name": "goal",
+            "type": "text",
+            "label": "What do you want to build?",
+            "maxLength": 60,
+            "help": "Optional",
+            "showIf": {
+              "field": "level",
+              "equals": "Working developer"
+            }
+          },
+          {
+            "name": "reminder",
+            "type": "checkbox",
+            "label": "Remind me on study days"
+          }
+        ],
+        "submit": {
+          "label": "Start learning",
+          "action": {
+            "type": "submit",
+            "to": "POST /enrollments"
+          }
+        }
+      }
+    ]
+  },
+  "screens": {
+    "courses": {
+      "background": "#faf5ff",
+      "stagger": 60,
+      "children": [
+        {
+          "type": "text",
+          "style": "title",
+          "value": "My courses"
+        },
+        {
+          "type": "list",
+          "title": "In progress",
+          "items": [
+            {
+              "title": "Kotlin basics",
+              "subtitle": "7 of 9 lessons",
+              "trailing": "78%"
+            },
+            {
+              "title": "Flutter layouts",
+              "subtitle": "2 of 7 lessons",
+              "trailing": "28%"
+            },
+            {
+              "title": "SQL joins",
+              "subtitle": "1 of 5 lessons",
+              "trailing": "20%"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "style": "caption",
+          "value": "Recommended for you"
+        },
+        {
+          "type": "carousel",
+          "items": [
+            {
+              "title": "Compose state",
+              "subtitle": "Android · 6 lessons",
+              "emoji": "🧩",
+              "colors": [
+                "#7c3aed",
+                "#4f46e5"
+              ],
+              "badge": "New"
+            },
+            {
+              "title": "Testing in Flutter",
+              "subtitle": "Flutter · 5 lessons",
+              "emoji": "🧪",
+              "colors": [
+                "#0284c7",
+                "#2563eb"
+              ]
+            },
+            {
+              "title": "REST basics",
+              "subtitle": "Backend · 4 lessons",
+              "emoji": "🔌",
+              "colors": [
+                "#059669",
+                "#0d9488"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "label": "Browse all courses",
+          "action": {
+            "type": "navigate",
+            "to": "/courses"
+          }
+        }
+      ]
+    },
+    "progress": {
+      "background": "#faf5ff",
+      "stagger": 60,
+      "children": [
+        {
+          "type": "text",
+          "style": "title",
+          "value": "Progress"
+        },
+        {
+          "type": "progress",
+          "label": "Weekly goal",
+          "caption": "5 of 7 days",
+          "value": 0.71
+        },
+        {
+          "type": "grid",
+          "columns": 4,
+          "items": [
+            {
+              "emoji": "🔥",
+              "label": "12-day streak"
+            },
+            {
+              "emoji": "🏅",
+              "label": "First course"
+            },
+            {
+              "emoji": "⚡",
+              "label": "Fast learner"
+            },
+            {
+              "emoji": "🎯",
+              "label": "Quiz ace"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "This month",
+          "items": [
+            {
+              "title": "Lessons finished",
+              "subtitle": "Since 1 Oct",
+              "trailing": "23"
+            },
+            {
+              "title": "Quizzes passed",
+              "subtitle": "Out of 11",
+              "trailing": "9"
+            },
+            {
+              "title": "Time spent",
+              "subtitle": "About 13 min a day",
+              "trailing": "6 h 40 min"
+            }
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "background": "#faf5ff",
+      "stagger": 60,
+      "children": [
+        {
+          "type": "text",
+          "style": "title",
+          "value": "Profile"
+        },
+        {
+          "type": "hero",
+          "title": "Morgan Stark",
+          "subtitle": "Learning since 2024 · Level 7",
+          "emoji": "👩🏽‍💻",
+          "colors": [
+            "#7c3aed",
+            "#2563eb"
+          ],
+          "action": {
+            "type": "navigate",
+            "to": "/learning/profile/edit"
+          },
+          "animation": "scaleIn"
+        },
+        {
+          "type": "grid",
+          "columns": 4,
+          "items": [
+            {
+              "emoji": "⚙️",
+              "label": "Settings"
+            },
+            {
+              "emoji": "🔒",
+              "label": "Security"
+            },
+            {
+              "emoji": "💬",
+              "label": "Help"
+            },
+            {
+              "emoji": "🌐",
+              "label": "Language"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Account",
+          "items": [
+            {
+              "title": "Email",
+              "subtitle": "morgan@•••.com"
+            },
+            {
+              "title": "Plan",
+              "subtitle": "Pro · renews 1 Dec"
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "label": "Log out",
+          "action": {
+            "type": "navigate",
+            "to": "/logout"
+          },
+          "style": "secondary"
+        }
+      ]
+    }
+  }
+}

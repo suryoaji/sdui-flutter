@@ -1,0 +1,269 @@
+{
+  "version": 1,
+  "screen": {
+    "background": "#f0f9ff",
+    "stagger": 60,
+    "children": [
+      {
+        "type": "text",
+        "style": "caption",
+        "value": "SUB → DPS · Fri 14 Nov"
+      },
+      {
+        "type": "text",
+        "style": "title",
+        "value": "Passenger details"
+      },
+      {
+        "type": "form",
+        "id": "travel-form",
+        "fields": [
+          {
+            "name": "title",
+            "type": "select",
+            "label": "Title",
+            "required": true,
+            "options": [
+              "Mr",
+              "Mrs",
+              "Ms"
+            ]
+          },
+          {
+            "name": "fullName",
+            "type": "text",
+            "label": "Full name (as on ID)",
+            "required": true,
+            "minLength": 3
+          },
+          {
+            "name": "birthDate",
+            "type": "date",
+            "label": "Date of birth",
+            "required": true
+          },
+          {
+            "name": "idType",
+            "type": "select",
+            "label": "ID type",
+            "required": true,
+            "options": [
+              "KTP",
+              "Passport"
+            ]
+          },
+          {
+            "name": "passport",
+            "type": "text",
+            "label": "Passport number",
+            "placeholder": "A1234567",
+            "required": true,
+            "pattern": "^[A-Z][0-9]{7}$",
+            "error": {
+              "en": "One letter, then 7 digits",
+              "id": "Satu huruf, lalu 7 angka"
+            },
+            "showIf": {
+              "field": "idType",
+              "equals": "Passport"
+            }
+          },
+          {
+            "name": "email",
+            "type": "email",
+            "label": "Email for the e-ticket",
+            "required": true
+          },
+          {
+            "name": "terms",
+            "type": "checkbox",
+            "label": "Names match the ID exactly",
+            "required": true
+          }
+        ],
+        "submit": {
+          "label": "Continue to payment",
+          "action": {
+            "type": "submit",
+            "to": "POST /bookings/passengers"
+          }
+        }
+      }
+    ]
+  },
+  "screens": {
+    "trips": {
+      "background": "#f0f9ff",
+      "stagger": 60,
+      "children": [
+        {
+          "type": "text",
+          "style": "title",
+          "value": "Trips"
+        },
+        {
+          "type": "progress",
+          "label": "Bali, 14–16 Nov",
+          "caption": "Tickets, hotel and check-in ready",
+          "value": 0.9
+        },
+        {
+          "type": "list",
+          "title": "Itinerary",
+          "items": [
+            {
+              "title": "SUB → DPS",
+              "subtitle": "Fri 14 Nov, 07:40",
+              "trailing": "GA 345"
+            },
+            {
+              "title": "Villa in Ubud",
+              "subtitle": "Check-in 14:00",
+              "trailing": "2 nights"
+            },
+            {
+              "title": "DPS → SUB",
+              "subtitle": "Sun 16 Nov, 18:10",
+              "trailing": "GA 348"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Past trips",
+          "items": [
+            {
+              "title": "Yogyakarta",
+              "subtitle": "August 2026",
+              "trailing": "3 nights"
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "label": "Check in online",
+          "action": {
+            "type": "navigate",
+            "to": "/trips/checkin"
+          }
+        }
+      ]
+    },
+    "inbox": {
+      "background": "#f0f9ff",
+      "stagger": 60,
+      "children": [
+        {
+          "type": "text",
+          "style": "title",
+          "value": "Inbox"
+        },
+        {
+          "type": "list",
+          "title": "Today",
+          "items": [
+            {
+              "title": "Gate change",
+              "subtitle": "GA 345 now boards at gate 4",
+              "trailing": "10:20"
+            },
+            {
+              "title": "Hotel confirmed",
+              "subtitle": "Villa in Ubud, 2 nights",
+              "trailing": "09:02"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Earlier",
+          "items": [
+            {
+              "title": "Price drop",
+              "subtitle": "Jakarta → Tokyo now Rp 4,9 juta",
+              "trailing": "Mon"
+            },
+            {
+              "title": "Points added",
+              "subtitle": "+320 from your last trip",
+              "trailing": "Sat"
+            }
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "background": "#f0f9ff",
+      "stagger": 60,
+      "children": [
+        {
+          "type": "text",
+          "style": "title",
+          "value": "Profile"
+        },
+        {
+          "type": "hero",
+          "title": "Jared Leto",
+          "subtitle": "Gold tier · 14 trips",
+          "emoji": "🧑🏻",
+          "colors": [
+            "#0369a1",
+            "#06b6d4"
+          ],
+          "action": {
+            "type": "navigate",
+            "to": "/travel/profile/edit"
+          },
+          "animation": "scaleIn"
+        },
+        {
+          "type": "grid",
+          "columns": 4,
+          "items": [
+            {
+              "emoji": "⚙️",
+              "label": "Settings"
+            },
+            {
+              "emoji": "🔒",
+              "label": "Security"
+            },
+            {
+              "emoji": "💬",
+              "label": "Help"
+            },
+            {
+              "emoji": "🌐",
+              "label": "Language"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Travel documents",
+          "items": [
+            {
+              "title": "Passport",
+              "subtitle": "Valid until 2031",
+              "trailing": "Saved"
+            },
+            {
+              "title": "ID card",
+              "subtitle": "KTP",
+              "trailing": "Saved"
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "label": "Log out",
+          "action": {
+            "type": "navigate",
+            "to": "/logout"
+          },
+          "style": "secondary"
+        }
+      ]
+    }
+  }
+}

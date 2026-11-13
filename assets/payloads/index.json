@@ -1,0 +1,102 @@
+[
+  {
+    "theme": "lending",
+    "preset": "home",
+    "file": "lending_home.json"
+  },
+  {
+    "theme": "lending",
+    "preset": "campaign",
+    "file": "lending_campaign.json"
+  },
+  {
+    "theme": "lending",
+    "preset": "experiment",
+    "file": "lending_experiment.json"
+  },
+  {
+    "theme": "lending",
+    "preset": "countdown",
+    "file": "lending_countdown.json"
+  },
+  {
+    "theme": "lending",
+    "preset": "form",
+    "file": "lending_form.json"
+  },
+  {
+    "theme": "food",
+    "preset": "home",
+    "file": "food_home.json"
+  },
+  {
+    "theme": "food",
+    "preset": "campaign",
+    "file": "food_campaign.json"
+  },
+  {
+    "theme": "food",
+    "preset": "experiment",
+    "file": "food_experiment.json"
+  },
+  {
+    "theme": "food",
+    "preset": "countdown",
+    "file": "food_countdown.json"
+  },
+  {
+    "theme": "food",
+    "preset": "form",
+    "file": "food_form.json"
+  },
+  {
+    "theme": "travel",
+    "preset": "home",
+    "file": "travel_home.json"
+  },
+  {
+    "theme": "travel",
+    "preset": "campaign",
+    "file": "travel_campaign.json"
+  },
+  {
+    "theme": "travel",
+    "preset": "experiment",
+    "file": "travel_experiment.json"
+  },
+  {
+    "theme": "travel",
+    "preset": "countdown",
+    "file": "travel_countdown.json"
+  },
+  {
+    "theme": "travel",
+    "preset": "form",
+    "file": "travel_form.json"
+  },
+  {
+    "theme": "learning",
+    "preset": "home",
+    "file": "learning_home.json"
+  },
+  {
+    "theme": "learning",
+    "preset": "campaign",
+    "file": "learning_campaign.json"
+  },
+  {
+    "theme": "learning",
+    "preset": "experiment",
+    "file": "learning_experiment.json"
+  },
+  {
+    "theme": "learning",
+    "preset": "countdown",
+    "file": "learning_countdown.json"
+  },
+  {
+    "theme": "learning",
+    "preset": "form",
+    "file": "learning_form.json"
+  }
+]

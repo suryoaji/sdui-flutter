@@ -1,0 +1,379 @@
+{
+  "version": 1,
+  "screen": {
+    "background": "#fff7ed",
+    "stagger": 70,
+    "children": [
+      {
+        "type": "text",
+        "style": "caption",
+        "value": "Delivering to Jl. Darmo 12"
+      },
+      {
+        "type": "text",
+        "style": "title",
+        "value": "What are you craving?"
+      },
+      {
+        "type": "hero",
+        "title": "Free delivery over Rp 50.000",
+        "subtitle": "From restaurants within 3 km",
+        "emoji": "🛵",
+        "colors": [
+          "#dc2626",
+          "#f97316"
+        ],
+        "action": {
+          "type": "navigate",
+          "to": "/promo/free-delivery"
+        },
+        "animation": "scaleIn"
+      },
+      {
+        "type": "grid",
+        "columns": 4,
+        "items": [
+          {
+            "emoji": "🍚",
+            "label": "Rice",
+            "action": {
+              "type": "navigate",
+              "to": "/c/rice"
+            }
+          },
+          {
+            "emoji": "🍜",
+            "label": "Noodles",
+            "action": {
+              "type": "navigate",
+              "to": "/c/noodles"
+            }
+          },
+          {
+            "emoji": "☕",
+            "label": "Coffee",
+            "action": {
+              "type": "navigate",
+              "to": "/c/coffee"
+            }
+          },
+          {
+            "emoji": "🥞",
+            "label": "Martabak",
+            "action": {
+              "type": "navigate",
+              "to": "/c/martabak"
+            }
+          },
+          {
+            "emoji": "🍗",
+            "label": "Chicken",
+            "action": {
+              "type": "navigate",
+              "to": "/c/chicken"
+            }
+          },
+          {
+            "emoji": "🥗",
+            "label": "Healthy",
+            "action": {
+              "type": "navigate",
+              "to": "/c/healthy"
+            }
+          },
+          {
+            "emoji": "🧋",
+            "label": "Drinks",
+            "action": {
+              "type": "navigate",
+              "to": "/c/drinks"
+            }
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "title": "Near you",
+        "actionLabel": "See all",
+        "action": {
+          "type": "navigate",
+          "to": "/food/all"
+        }
+      },
+      {
+        "type": "carousel",
+        "items": [
+          {
+            "title": "Warung Bu Tini",
+            "subtitle": "Nasi goreng · 15 min",
+            "emoji": "🍳",
+            "colors": [
+              "#f97316",
+              "#dc2626"
+            ],
+            "badge": "4.8 ★"
+          },
+          {
+            "title": "Kopi Pojok",
+            "subtitle": "Es kopi susu · 10 min",
+            "emoji": "🧊",
+            "colors": [
+              "#78350f",
+              "#a16207"
+            ],
+            "badge": "Promo"
+          },
+          {
+            "title": "Bakso Pak Man",
+            "subtitle": "Bakso urat · 20 min",
+            "emoji": "🍲",
+            "colors": [
+              "#b91c1c",
+              "#ea580c"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "progress",
+        "label": "Next free delivery",
+        "caption": "3 of 5 orders this week",
+        "value": 0.6
+      },
+      {
+        "type": "list",
+        "title": "Order again",
+        "items": [
+          {
+            "title": "Nasi goreng kampung",
+            "subtitle": "Warung Bu Tini",
+            "trailing": "Rp 28.000"
+          },
+          {
+            "title": "Es kopi susu",
+            "subtitle": "Kopi Pojok",
+            "trailing": "Rp 18.000"
+          }
+        ]
+      },
+      {
+        "type": "button",
+        "label": "Track my order",
+        "action": {
+          "type": "navigate",
+          "to": "/orders/active"
+        }
+      },
+      {
+        "type": "tabbar",
+        "items": [
+          {
+            "emoji": "🏠",
+            "label": "Home",
+            "screen": "home"
+          },
+          {
+            "emoji": "🧾",
+            "label": "Orders",
+            "screen": "orders"
+          },
+          {
+            "emoji": "❤️",
+            "label": "Saved",
+            "screen": "saved"
+          },
+          {
+            "emoji": "👤",
+            "label": "Profile",
+            "screen": "profile"
+          }
+        ]
+      }
+    ]
+  },
+  "screens": {
+    "orders": {
+      "background": "#fff7ed",
+      "stagger": 60,
+      "children": [
+        {
+          "type": "text",
+          "style": "title",
+          "value": "Orders"
+        },
+        {
+          "type": "progress",
+          "label": "Nasi goreng kampung",
+          "caption": "Your driver is 4 minutes away",
+          "value": 0.75
+        },
+        {
+          "type": "list",
+          "title": "Past orders",
+          "items": [
+            {
+              "title": "Es kopi susu × 2",
+              "subtitle": "Kopi Pojok · Yesterday",
+              "trailing": "Rp 36.000"
+            },
+            {
+              "title": "Bakso urat",
+              "subtitle": "Bakso Pak Man · Monday",
+              "trailing": "Rp 32.000"
+            },
+            {
+              "title": "Martabak manis",
+              "subtitle": "Martabak Bangka · Saturday",
+              "trailing": "Rp 45.000"
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "label": "Order the last meal again",
+          "action": {
+            "type": "navigate",
+            "to": "/orders/reorder"
+          }
+        }
+      ]
+    },
+    "saved": {
+      "background": "#fff7ed",
+      "stagger": 60,
+      "children": [
+        {
+          "type": "text",
+          "style": "title",
+          "value": "Saved"
+        },
+        {
+          "type": "text",
+          "style": "caption",
+          "value": "Places you keep coming back to"
+        },
+        {
+          "type": "carousel",
+          "items": [
+            {
+              "title": "Warung Bu Tini",
+              "subtitle": "Rice · 1.2 km",
+              "emoji": "🍳",
+              "colors": [
+                "#f97316",
+                "#dc2626"
+              ],
+              "badge": "4.8 ★"
+            },
+            {
+              "title": "Soto Cak Har",
+              "subtitle": "Soup · 2.4 km",
+              "emoji": "🍲",
+              "colors": [
+                "#ca8a04",
+                "#b45309"
+              ]
+            },
+            {
+              "title": "Kopi Pojok",
+              "subtitle": "Coffee · 0.8 km",
+              "emoji": "☕",
+              "colors": [
+                "#78350f",
+                "#a16207"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Saved dishes",
+          "items": [
+            {
+              "title": "Nasi goreng kampung",
+              "subtitle": "Warung Bu Tini",
+              "trailing": "Rp 28.000"
+            },
+            {
+              "title": "Soto ayam",
+              "subtitle": "Soto Cak Har",
+              "trailing": "Rp 22.000"
+            }
+          ]
+        }
+      ]
+    },
+    "profile": {
+      "background": "#fff7ed",
+      "stagger": 60,
+      "children": [
+        {
+          "type": "text",
+          "style": "title",
+          "value": "Profile"
+        },
+        {
+          "type": "hero",
+          "title": "Connor Wicks",
+          "subtitle": "Gold member · 128 orders",
+          "emoji": "🧑🏽",
+          "colors": [
+            "#dc2626",
+            "#f97316"
+          ],
+          "action": {
+            "type": "navigate",
+            "to": "/food/profile/edit"
+          },
+          "animation": "scaleIn"
+        },
+        {
+          "type": "grid",
+          "columns": 4,
+          "items": [
+            {
+              "emoji": "⚙️",
+              "label": "Settings"
+            },
+            {
+              "emoji": "🔒",
+              "label": "Security"
+            },
+            {
+              "emoji": "💬",
+              "label": "Help"
+            },
+            {
+              "emoji": "🌐",
+              "label": "Language"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Account",
+          "items": [
+            {
+              "title": "Address",
+              "subtitle": "Jl. Darmo 12, Surabaya"
+            },
+            {
+              "title": "Payment",
+              "subtitle": "E-wallet •••• 0912",
+              "trailing": "Default"
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "label": "Log out",
+          "action": {
+            "type": "navigate",
+            "to": "/logout"
+          },
+          "style": "secondary"
+        }
+      ]
+    }
+  }
+}
