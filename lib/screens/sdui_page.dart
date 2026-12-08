@@ -291,29 +291,7 @@ class _SduiPageState extends State<SduiPage> {
   }
 
   Future<void> _askUrl() async {
-    final controller = TextEditingController();
-    final input = await showDialog<String>(
-      context: context,
-      builder:
-          (context) => AlertDialog(
-            title: const Text('Load a payload'),
-            content: TextField(
-              controller: controller,
-              autofocus: true,
-              keyboardType: TextInputType.url,
-              decoration: const InputDecoration(
-                hintText: 'https://…/payload.json or a playground share link',
-                border: OutlineInputBorder(),
-              ),
-              onSubmitted: (v) => Navigator.pop(context, v),
-            ),
-            actions: [
-              TextButton(onPressed: () => Navigator.pop(context), child: const Text('Cancel')),
-              FilledButton(onPressed: () => Navigator.pop(context, controller.text), child: const Text('Load')),
-            ],
-          ),
-    );
-    controller.dispose();
+    final input = await showDialog<String>(context: context, builder: (context) => const _LoadPayloadDialog());
     if (input != null && input.trim().isNotEmpty) await _openUrl(input);
   }
 
@@ -353,6 +331,47 @@ class _Origin extends StatelessWidget {
           overflow: TextOverflow.ellipsis,
           style: TextStyle(fontSize: 11, color: palette.muted),
         ),
+      ],
+    );
+  }
+}
+
+/// Asks for a payload URL or a playground share link. It owns its text
+/// controller, so the controller lives until the dialog has finished closing:
+/// disposing it as soon as the dialog returned broke the closing animation.
+class _LoadPayloadDialog extends StatefulWidget {
+  const _LoadPayloadDialog();
+
+  @override
+  State<_LoadPayloadDialog> createState() => _LoadPayloadDialogState();
+}
+
+class _LoadPayloadDialogState extends State<_LoadPayloadDialog> {
+  final _controller = TextEditingController();
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return AlertDialog(
+      title: const Text('Load a payload'),
+      content: TextField(
+        controller: _controller,
+        autofocus: true,
+        keyboardType: TextInputType.url,
+        decoration: const InputDecoration(
+          hintText: 'https://…/payload.json or a playground share link',
+          border: OutlineInputBorder(),
+        ),
+        onSubmitted: (v) => Navigator.pop(context, v),
+      ),
+      actions: [
+        TextButton(onPressed: () => Navigator.pop(context), child: const Text('Cancel')),
+        FilledButton(onPressed: () => Navigator.pop(context, _controller.text), child: const Text('Load')),
       ],
     );
   }

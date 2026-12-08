@@ -91,6 +91,27 @@ void main() {
     expect(find.text('Home'), findsOneWidget);
   });
 
+  for (final close in ['Cancel', 'Load', 'outside']) {
+    testWidgets('the load dialog closes cleanly with $close', (tester) async {
+      await pumpApp(tester);
+      await tester.tap(find.byTooltip('Load from URL or share link'));
+      // The hero emoji bobs forever, so pump a fixed time instead of settling
+      await tester.pump();
+      await tester.pump(const Duration(seconds: 1));
+      expect(find.text('Load a payload'), findsOneWidget);
+      if (close == 'outside') {
+        await tester.tapAt(const Offset(10, 10));
+      } else {
+        await tester.tap(find.text(close));
+      }
+      // Let the dialog's closing animation run to the end
+      await tester.pump();
+      await tester.pump(const Duration(seconds: 1));
+      expect(tester.takeException(), isNull);
+      expect(find.text('Load a payload'), findsNothing);
+    });
+  }
+
   test('countdown format', () {
     const s = SduiStrings.english;
     expect(formatCountdown(const Duration(days: 3, hours: 4, minutes: 5, seconds: 6), s), '3d 04:05:06');
